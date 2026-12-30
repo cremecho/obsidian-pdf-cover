@@ -1,0 +1,10 @@
+{
+  "id": "pdf-cover",
+  "name": "PDF Cover",
+  "version": "1.0.1",
+  "minAppVersion": "1.16.0",
+  "description": "Show the first page of an embedded PDF as a cover. Double-click it to open the file in your default PDF reader.",
+  "author": "cremecho",
+  "authorUrl": "https://github.com/cremecho",
+  "isDesktopOnly": true
+}

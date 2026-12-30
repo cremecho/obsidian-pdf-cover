@@ -1,0 +1,48 @@
+button.pdf-cover-target {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  vertical-align: top;
+  height: auto;
+  max-width: 100%;
+  padding: 0;
+  gap: 5px;
+  background: transparent;
+  box-shadow: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.pdf-cover-page {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: var(--radius-s);
+  box-shadow: 0 0 0 1px var(--background-modifier-border), var(--shadow-s);
+  color: var(--text-muted);
+}
+
+.pdf-cover-page:empty {
+  aspect-ratio: 1 / 1.414;
+  background: var(--background-secondary);
+}
+
+.pdf-cover-page canvas {
+  display: block;
+  width: 100%;
+  max-height: inherit;
+  object-fit: contain;
+}
+
+.pdf-cover-name {
+  font-size: var(--font-smallest);
+  line-height: 1.5;
+  color: var(--text-muted);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+button.pdf-cover-target:is(:hover, :focus-visible) .pdf-cover-name {
+  color: var(--text-accent);
+}
