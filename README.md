@@ -2,7 +2,7 @@
 
 See the first page of a PDF in your Obsidian note. Double-click the cover or its filename to open the original in your default PDF reader.
 
-[简体中文](./README.zh-CN.md) · [Download](https://github.com/cremecho/obsidian-pdf-cover/releases/latest) · [Try the example](./docs/example/) · [Report a problem](https://github.com/cremecho/obsidian-pdf-cover/issues)
+[简体中文](./README.zh-CN.md) · [Install from Obsidian Community](https://community.obsidian.md/plugins/pdf-cover) · [Try the example](https://github.com/cremecho/obsidian-pdf-cover/tree/main/docs/example) · [Report a problem](https://github.com/cremecho/obsidian-pdf-cover/issues)
 
 ![A note embeds Coastal Atlas.pdf as a first-page cover with the filename underneath.](./docs/cover.png)
 
@@ -30,6 +30,10 @@ Move the cursor off the line to see the cover. Double-click it to read the full 
 ## Install
 
 PDF Cover is a free community plugin for **Obsidian desktop 1.16.0 or later**. It has no settings to configure.
+
+Open [PDF Cover in the community directory](https://community.obsidian.md/plugins/pdf-cover) and select **Add to Obsidian**, or search for **PDF Cover** by **cremecho** in **Settings → Community plugins → Browse**. Select **Install**, then **Enable**.
+
+### Manual installation
 
 1. Download [main.js](https://github.com/cremecho/obsidian-pdf-cover/releases/latest/download/main.js), [manifest.json](https://github.com/cremecho/obsidian-pdf-cover/releases/latest/download/manifest.json) and [styles.css](https://github.com/cremecho/obsidian-pdf-cover/releases/latest/download/styles.css) from the same [release](https://github.com/cremecho/obsidian-pdf-cover/releases/latest).
 2. Place all three files directly in `.obsidian/plugins/pdf-cover/` inside your vault.

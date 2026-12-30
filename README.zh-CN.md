@@ -2,7 +2,7 @@
 
 把 PDF 拖进 Obsidian 笔记，正文里就会显示第一页和文件名。**双击封面或文件名**，系统默认的 PDF 阅读器会打开原文件。
 
-[English](./README.md) · [下载插件](https://github.com/cremecho/obsidian-pdf-cover/releases/latest) · [示例文件](./docs/example/) · [反馈问题](https://github.com/cremecho/obsidian-pdf-cover/issues)
+[English](./README.md) · [从插件市场安装](https://community.obsidian.md/plugins/pdf-cover) · [示例文件](https://github.com/cremecho/obsidian-pdf-cover/tree/main/docs/example) · [反馈问题](https://github.com/cremecho/obsidian-pdf-cover/issues)
 
 ![用普通 PDF 嵌入展示《Coastal Atlas》的灯塔封面，双击即可打开原文件](./docs/cover-zh.png)
 
@@ -19,6 +19,10 @@
 | 许可 | [MIT](./LICENSE) |
 
 ## 安装
+
+打开 [PDF Cover 插件市场页面](https://community.obsidian.md/plugins/pdf-cover)，点击 **Add to Obsidian**。也可以在桌面端进入 **设置 → 第三方插件 → 浏览**，搜索 **PDF Cover**，确认作者是 **cremecho**，然后点击「安装」和「启用」。
+
+### 手动安装
 
 1. 从[同一个发布版本](https://github.com/cremecho/obsidian-pdf-cover/releases/latest)下载 [main.js](https://github.com/cremecho/obsidian-pdf-cover/releases/latest/download/main.js)、[manifest.json](https://github.com/cremecho/obsidian-pdf-cover/releases/latest/download/manifest.json) 和 [styles.css](https://github.com/cremecho/obsidian-pdf-cover/releases/latest/download/styles.css)。
 2. 在笔记库的 `.obsidian/plugins/` 下新建 `pdf-cover` 文件夹。
